@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>책결 · 백그라운드 낭독 · Media playback</title>
+<style>
+:root{color-scheme:light;background:#faf7ef;color:#302a23;font-family:system-ui,sans-serif;line-height:1.85}
+main{max-width:680px;margin:0 auto;padding:42px 24px 88px;overflow-wrap:anywhere;word-break:keep-all}
+a,strong{color:#164f47}a{text-underline-offset:4px} h1{font-family:serif;font-size:clamp(26px,5vw,36px);margin:18px 0 0}
+h2{font-size:19px;color:#164f47;margin:32px 0 6px}p{margin:0 0 14px}
+header,article+article{border-top:1px solid #c7ba99;padding-top:20px}article+article{margin-top:60px}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}video{background:#171916;display:block;width:min(100%,370px);max-height:70vh;margin:24px auto}
+</style></head><body><main><header><strong>책결　Chaekgyeol</strong></header>
+<h1>백그라운드 낭독</h1>
+<p>본문 가운데를 누른 뒤 ‘듣기’를 선택하면 기기의 음성으로 읽습니다. 홈 화면으로 나가도 낭독은 이어집니다. Android 재생 카드에서 진행률을 확인하거나 잠시 멈출 수 있습니다. 본문 아래 ■를 누르면 낭독과 서비스가 종료됩니다.</p>
+<video controls playsinline preload="metadata" src="listening.mp4"></video>
+<p><a href="listening.mp4">영상 열기 · Open MP4</a></p>
+<section lang="en"><h2>Media playback in Chaekgyeol</h2>
+<p>The user taps the center of the page and selects Listen (듣기). On first use they select an installed offline voice. Returning to the home screen leaves speech playing. The Android media card shows progress and offers Pause. The square Stop button in the reader ends the session and releases the foreground service.</p>
+<p>FOREGROUND_SERVICE_MEDIA_PLAYBACK keeps the user-requested narration running between passages. Deferring or interrupting it would break continuous playback when the screen is off. The service never starts on boot.</p></section>
+</main></body></html>
